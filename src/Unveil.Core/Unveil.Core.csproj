@@ -6,7 +6,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="System.Management" Version="10.0.15" />
+    <PackageReference Include="System.Management" Version="10.0.16" />
     <PackageReference Include="System.Diagnostics.PerformanceCounter" Version="10.0.15" />
   </ItemGroup>
 
